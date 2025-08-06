@@ -1,0 +1,4 @@
+config { type: "view" }
+
+SELECT * 
+FROM ${ref("first_model")}

@@ -1,0 +1,4 @@
+config { type: "view" }
+
+SELECT "Test" as name,
+        "Test2" as name2
